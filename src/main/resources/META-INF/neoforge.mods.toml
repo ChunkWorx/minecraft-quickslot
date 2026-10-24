@@ -9,7 +9,7 @@ config="quickslot.mixins.json"
 modId="quickslot"
 version="${version}"
 displayName="Quick Slot"
-authors="Rusty Shackleford, nfx"
+authors="Chunkworks"
 description='''One additional carried item stack, swapped with the selected hotbar slot.'''
 
 [[dependencies.quickslot]]

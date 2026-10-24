@@ -131,7 +131,7 @@ items. Updates are sent on changes and tracking/lifecycle boundaries, not every 
 
 ## Licence
 
-Copyright (C) 2026 Rusty Shackleford and nfx. AGPL-3.0-or-later; see [LICENSE](LICENSE).
+Copyright (C) 2026 Chunkworks. AGPL-3.0-or-later; see [LICENSE](LICENSE).
 
 ## Backpacks+ companion fit
 
